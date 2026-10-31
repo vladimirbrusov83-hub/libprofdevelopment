@@ -31,10 +31,10 @@
       "note": "superseded by #46 (2026-11-16); 2025 rows are filtered out of the page"
     },
     "7": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "no change"
+      "lastChecked": "2026-10-31",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-01-29",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "9": {
       "lastChecked": "2026-09-02",
@@ -84,9 +84,9 @@
       "note": "superseded by #15 (2026-11-18); 2025 rows are filtered out of the page"
     },
     "17": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-10-31",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-11-14",
       "note": "403 from https://www.cni.org/event/fall-2026-membership-meeting"
     },
     "18": {
@@ -216,10 +216,10 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "39": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-10-31",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-01-29",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "40": {
       "lastChecked": "2026-10-22",
@@ -234,9 +234,9 @@
       "note": "verified pipeline: no change"
     },
     "42": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-10-31",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-11-30",
       "note": "verified pipeline: no change"
     },
     "43": {
@@ -288,10 +288,10 @@
       "note": "Amigos page covers only the Dec 10 2025 session; no future edition announced"
     },
     "51": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-10-31",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-01-29",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "52": {
       "lastChecked": "2026-09-02",
@@ -306,10 +306,10 @@
       "note": "verified pipeline: no change"
     },
     "54": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"October 28, 2026\nConference Begins\nOctober 30, 2026\nConference Ends\" | regular_rate_ends: \"Regular Rate (September 24—October 30, 2026)\""
+      "lastChecked": "2026-10-31",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-01-29",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "55": {
       "lastChecked": "2026-10-22",
@@ -348,9 +348,9 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "61": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-10-31",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-11-30",
       "note": "verified pipeline: no change"
     },
     "62": {
@@ -414,10 +414,10 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "73": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-10-31",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "hand fix: rate table 'ADVANCE By Oct 26'; 'Workshop rates will increase by $25 each after October 26.' (am26-reg-rates-and-policies)"
+      "recheckAfter": "2026-11-30",
+      "note": "verified pipeline: no change"
     },
     "74": {
       "lastChecked": "2026-10-22",
@@ -474,10 +474,10 @@
       "note": "bibliotheksverband.de KI-Fachtag page returns no content; no 2027 KI-Fachtag announced"
     },
     "83": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-10-31",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "recheckAfter": "2026-11-30",
+      "note": "dates: \"March 21 – 24, 2027 // Austin, Texas + Online\" | proposals_due: \"Call for Proposals Open: Aug 26 – Nov 1, 2026\""
     },
     "84": {
       "lastChecked": "2026-10-22",
@@ -606,21 +606,21 @@
       "note": "500 from https://cultural.icpna.edu.pe/"
     },
     "105": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-10-31",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-01-29",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "106": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-10-31",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-11-30",
       "note": "verified pipeline: no change"
     },
     "107": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-10-31",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-11-30",
       "note": "verified pipeline: no change"
     },
     "108": {
@@ -635,10 +635,10 @@
       "recheckAfter": "2026-11-21"
     },
     "110": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-10-31",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"November 17–19, 2026\" | registration_closes: \"Last Day for Virtual Registration\nNovember 1, 2026\""
+      "recheckAfter": "2026-11-30",
+      "note": "verified pipeline: no change"
     },
     "111": {
       "lastChecked": "2026-10-22",
@@ -736,10 +736,10 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "127": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"City St George’s, University of London, 21-23 April 2027\" | proposals_due: \"Call for presentations deadline: 11 November 2026 (16:00 GMT)\""
+      "lastChecked": "2026-10-31",
+      "outcome": "blocked",
+      "recheckAfter": "2026-11-14",
+      "note": "503 from https://www.lilacconference.com/"
     },
     "128": {
       "lastChecked": "2026-10-22",
@@ -784,9 +784,9 @@
       "note": "verified pipeline: no change"
     },
     "136": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-10-31",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-11-14",
       "note": "403 from https://alise.org/event/ALISE2026"
     },
     "137": {
