@@ -31,9 +31,9 @@
       "note": "superseded by #46 (2026-11-16); 2025 rows are filtered out of the page"
     },
     "7": {
-      "lastChecked": "2026-10-31",
+      "lastChecked": "2026-11-04",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-29",
+      "recheckAfter": "2027-02-02",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "9": {
@@ -168,10 +168,10 @@
       "note": "dates: \"will be held in Cologne, Germany during July 28-July 30, 2027\" | location: \"Cologne, Germany\" | papers_due: \"February 20\n2027\nSubmission Deadline\" | registration_closes: \"April 10\n2027\nRegistration Deadline\" | proposals_due: \"May 25\n2027\nProposal for Tutorials Deadline\""
     },
     "31": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-04",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"LAK27 conference, Recife, Brazil |\n8-12 March 2027\" | papers_due: \"Practitioner Submission Deadline |\n13 Oct 2026 22 Oct 2026\" | proposals_due: \"AI Agents Academy Submission Deadline |\n13 Oct 2026 27 Oct 2026\" | posters_due: \"Poster/Demo Submission Deadline |\n9 Nov 2026\" | papers_due: \"Submission Deadline for papers to individual workshops that issue calls** |\n4 Dec 2026\" | early_bird_ends"
+      "recheckAfter": "2026-12-04",
+      "note": "dates: \"8-12 March 2027\" | posters_due: \"Poster/Demo Submission Deadline |\n9 Nov 2026\" | early_bird_ends: \"Early-bird registration closes at 11:59 pm PST |\n15 Jan 2027\""
     },
     "32": {
       "lastChecked": "2026-10-22",
@@ -216,9 +216,9 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "39": {
-      "lastChecked": "2026-10-31",
+      "lastChecked": "2026-11-04",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-29",
+      "recheckAfter": "2027-02-02",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "40": {
@@ -258,10 +258,10 @@
       "note": "dates: \"Denver, CO | June 1–4, 2027\" | registration_closes: \"April 16, 2027 Presenter registration deadline\" | papers_due: \"must be uploaded via the presenter portal by May 17, 2027.\""
     },
     "46": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-04",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "recheckAfter": "2026-12-04",
+      "note": "dates: \"Live online conference November 16-17, 12:00 pm - 4:30 pm ET\" | registration_closes: \"Fall Session (Register by November 16) | November 16-17, 2026 | 12:00 - 4:30 pm ET\""
     },
     "47": {
       "lastChecked": "2026-10-22",
@@ -288,9 +288,9 @@
       "note": "Amigos page covers only the Dec 10 2025 session; no future edition announced"
     },
     "51": {
-      "lastChecked": "2026-10-31",
+      "lastChecked": "2026-11-04",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-29",
+      "recheckAfter": "2027-02-02",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "52": {
@@ -306,10 +306,10 @@
       "note": "verified pipeline: no change"
     },
     "54": {
-      "lastChecked": "2026-10-31",
-      "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-29",
-      "note": "verified pipeline: no next edition on saved pages"
+      "lastChecked": "2026-11-04",
+      "outcome": "resolved",
+      "recheckAfter": "2026-12-04",
+      "note": "dates: \"The 2027 Conference on AI and Higher Education will be November 3–5, 2027, in San Jaun, Puerto Rico, and online November 10–12, 2027.\" | location: \"San Jaun, Puerto Rico, and online\""
     },
     "55": {
       "lastChecked": "2026-10-22",
@@ -348,9 +348,9 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "61": {
-      "lastChecked": "2026-10-31",
+      "lastChecked": "2026-11-04",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-30",
+      "recheckAfter": "2026-12-04",
       "note": "verified pipeline: no change"
     },
     "62": {
@@ -588,9 +588,9 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "102": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-04",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-02",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "103": {
@@ -606,9 +606,9 @@
       "note": "500 from https://cultural.icpna.edu.pe/"
     },
     "105": {
-      "lastChecked": "2026-10-31",
+      "lastChecked": "2026-11-04",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-29",
+      "recheckAfter": "2027-02-02",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "106": {
@@ -688,10 +688,10 @@
       "note": "rbms.info lists the 2026 conference only"
     },
     "119": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-04",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"The Library Publishing Coalition (LPC) is now accepting proposals for the 2027 Virtual Library Publishing Forum to be held May 10-13, 2027!\" | proposals_due: \"The proposal deadline is November 6, 2026.\""
+      "recheckAfter": "2026-12-04",
+      "note": "dates: \"accepting proposals for the 2027 Virtual Library Publishing Forum to be held May 10-13, 2027!\" | proposals_due: \"The proposal deadline is November 6, 2026.\""
     },
     "120": {
       "lastChecked": "2026-10-22",
@@ -736,10 +736,10 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "127": {
-      "lastChecked": "2026-10-31",
-      "outcome": "blocked",
-      "recheckAfter": "2026-11-14",
-      "note": "503 from https://www.lilacconference.com/"
+      "lastChecked": "2026-11-04",
+      "outcome": "resolved",
+      "recheckAfter": "2026-12-04",
+      "note": "dates: \"City St George’s, University of London, 21-23 April 2027\" | proposals_due: \"Call for presentations deadline: 16 November 2026 (15:00 GMT)\""
     },
     "128": {
       "lastChecked": "2026-10-22",
@@ -868,10 +868,10 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "151": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-04",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"Conference Date: 24 th – 28 th May, 2027, Livingstone, Zambia\" | papers_due: \"Submission of full papers – 26 th October 2026\" | proposals_due: \"Submission of description for Ignite Talks – 9 th November, 2026\" | posters_due: \"Submission of the representation (picture) of full poster – 27 th December 2026\""
+      "recheckAfter": "2026-12-04",
+      "note": "dates: \"to be held from 24-28 May 2027 in Livingstone, Zambia\" | papers_due: \"Submission of presentation slides (PowerPoint) – 27 th December 2026\" | proposals_due: \"Submission of description for Ignite Talks – 9 th November, 2026\""
     },
     "152": {
       "lastChecked": "2026-09-02",

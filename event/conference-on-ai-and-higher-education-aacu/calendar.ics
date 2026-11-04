@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Professional Development for Academic Libraries//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:conf-54-2027-11-03@libprofdevelopment
+DTSTAMP:20261104T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271113
+SUMMARY:Conference on AI and Higher Education (AAC&U)
+LOCATION:San Juan\, Puerto Rico + Online
+DESCRIPTION:American Association of Colleges & Universities (AAC&U) · https://www.aacu.org/event/conference-on-ai-and-higher-education
+URL:https://www.aacu.org/event/conference-on-ai-and-higher-education
+END:VEVENT
+END:VCALENDAR
