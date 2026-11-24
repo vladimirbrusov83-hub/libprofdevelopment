@@ -1,15 +1,15 @@
 {
   "entries": {
     "1": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"Our next conference is scheduled for June 7-10, 2027 .\""
+      "recheckAfter": "2026-12-24",
+      "note": "verified pipeline: no change"
     },
     "2": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "3": {
@@ -19,9 +19,9 @@
       "note": "ai4libraries.org shows only 'Stay Tuned' for 2026 — no dates announced; 2025 row renders nowhere"
     },
     "4": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "5": {
@@ -31,9 +31,9 @@
       "note": "superseded by #46 (2026-11-16); 2025 rows are filtered out of the page"
     },
     "7": {
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-02-02",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "9": {
@@ -67,15 +67,16 @@
       "note": "superseded by #14 (2026-10-14); 2025 rows are filtered out of the page"
     },
     "14": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "15": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "16": {
       "lastChecked": "2026-09-02",
@@ -84,9 +85,9 @@
       "note": "superseded by #15 (2026-11-18); 2025 rows are filtered out of the page"
     },
     "17": {
-      "lastChecked": "2026-10-31",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-14",
+      "recheckAfter": "2026-12-08",
       "note": "403 from https://www.cni.org/event/fall-2026-membership-meeting"
     },
     "18": {
@@ -108,10 +109,10 @@
       "note": "charleston-hub.com lists the June 2026 Berlin edition and past years; no 2027 date"
     },
     "21": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "recheckAfter": "2026-12-24",
+      "note": "dates: \"Join us from 9-13 August 2027 for IFLA’s Centenary in London, United Kingdom.\" | early_bird_ends: \"Early Bird Rate until 13 May 2027, 24:00 CEST\" | regular_rate_ends: \"Standard RAte until 7 August 2027, 24:00 CEST\""
     },
     "22": {
       "lastChecked": "2026-09-02",
@@ -120,21 +121,21 @@
       "note": "superseded by #21 (2026-08-10); 2025 rows are filtered out of the page"
     },
     "23": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "not-found",
-      "recheckAfter": "2026-12-21",
+      "recheckAfter": "2027-01-23",
       "note": "404 from https://liberconference.eu/"
     },
     "24": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-12-24",
       "note": "verified pipeline: no change"
     },
     "25": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-12-08",
       "note": "403 from https://events.educause.edu/annual-conference"
     },
     "26": {
@@ -144,100 +145,100 @@
       "note": "superseded by #25 (2026-09-29); 2025 rows are filtered out of the page"
     },
     "27": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-12-08",
       "note": "403 from https://events.educause.edu/educause-summit/2026"
     },
     "28": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "no change"
+      "recheckAfter": "2026-12-24",
+      "note": "verified pipeline: no change"
     },
     "29": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "30": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"will be held in Cologne, Germany during July 28-July 30, 2027\" | location: \"Cologne, Germany\" | papers_due: \"February 20\n2027\nSubmission Deadline\" | registration_closes: \"April 10\n2027\nRegistration Deadline\" | proposals_due: \"May 25\n2027\nProposal for Tutorials Deadline\""
+      "recheckAfter": "2026-12-24",
+      "note": "dates: \"will be held in Cologne, Germany during July 28-July 30, 2027\" | papers_due: \"February 20 2027 Submission Deadline\" | registration_closes: \"April 10 2027 Registration Deadline\" | proposals_due: \"May 25 2027 Proposal for Tutorials Deadline\""
     },
     "31": {
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-12-04",
-      "note": "dates: \"8-12 March 2027\" | posters_due: \"Poster/Demo Submission Deadline |\n9 Nov 2026\" | early_bird_ends: \"Early-bird registration closes at 11:59 pm PST |\n15 Jan 2027\""
+      "recheckAfter": "2026-12-24",
+      "note": "dates: \"8-12 March 2027\" | papers_due: \"04 Dec 2026: Deadline for submission of papers to individual workshops that issue calls**\" | early_bird_ends: \"Early-bird registration closes at 11:59 pm PST |\n15 Jan 2027\""
     },
     "32": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "33": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "34": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "35": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-12-24",
       "note": "verified pipeline: no change"
     },
     "36": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-12-24",
       "note": "verified pipeline: no change"
     },
     "37": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-12-24",
       "note": "verified pipeline: no change"
     },
     "38": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "39": {
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-02-02",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "40": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "hand check: Oct 25 = Student Impact Challenge (high school), Nov 1 = startup competition; not for librarians. Oct 29 discount confirmed"
+      "recheckAfter": "2026-12-24",
+      "note": "verified pipeline: no change"
     },
     "41": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "42": {
-      "lastChecked": "2026-10-31",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-30",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "43": {
       "lastChecked": "2026-09-02",
@@ -246,33 +247,33 @@
       "note": "con.openedx.org covers the May 2026 Salt Lake City conference only"
     },
     "44": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "45": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"Denver, CO | June 1–4, 2027\" | registration_closes: \"April 16, 2027 Presenter registration deadline\" | papers_due: \"must be uploaded via the presenter portal by May 17, 2027.\""
+      "recheckAfter": "2026-12-24",
+      "note": "dates: \"We will gather June 1–4 in Denver, CO, for the 2027 AIR Forum!\" | early_bird_ends: \"Early\nMid-February – March 31\" | regular_rate_ends: \"Regular\nApril 1–30\""
     },
     "46": {
-      "lastChecked": "2026-11-04",
-      "outcome": "resolved",
-      "recheckAfter": "2026-12-04",
-      "note": "dates: \"Live online conference November 16-17, 12:00 pm - 4:30 pm ET\" | registration_closes: \"Fall Session (Register by November 16) | November 16-17, 2026 | 12:00 - 4:30 pm ET\""
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "47": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-12-08",
       "note": "403 from https://www.ifla.org/events/save-the-date-ifla-wlic-2026-satellite-conference-ai-in-public-libraries/"
     },
     "48": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "49": {
@@ -288,9 +289,9 @@
       "note": "Amigos page covers only the Dec 10 2025 session; no future edition announced"
     },
     "51": {
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-02-02",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "52": {
@@ -300,22 +301,22 @@
       "note": "Northwestern Qatar page covers only the Feb 2025 symposium; no future edition announced"
     },
     "53": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "recheckAfter": "2026-12-24",
+      "note": "dates: \"The 5th annual Teaching and Learning with AI Conference will be held June 1-3, 2027.\" | proposals_due: \"The deadline to submit a proposal is 11:59p.m. EST on January 22, 2027.\" | early_bird_ends: \"Early Bird: $700 (ends March 5, 2027)\" | regular_rate_ends: \"General Registration: $800 (ends May 17, 2027)\" | registration_closes: \"Presenters: $650 (must register by April 9, 2027)\""
     },
     "54": {
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-12-04",
-      "note": "dates: \"The 2027 Conference on AI and Higher Education will be November 3–5, 2027, in San Jaun, Puerto Rico, and online November 10–12, 2027.\" | location: \"San Jaun, Puerto Rico, and online\""
+      "recheckAfter": "2026-12-24",
+      "note": "verified pipeline: no change"
     },
     "55": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "56": {
       "lastChecked": "2026-09-02",
@@ -324,33 +325,33 @@
       "note": "superseded by #61 Magna AI in Education Conference 2026; series renamed"
     },
     "57": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "58": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "59": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "not-found",
-      "recheckAfter": "2026-12-21",
+      "recheckAfter": "2027-01-23",
       "note": "404 from https://pwd.aa.ufl.edu/ai2-summit/"
     },
     "60": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "61": {
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-12-04",
+      "recheckAfter": "2026-12-24",
       "note": "verified pipeline: no change"
     },
     "62": {
@@ -366,27 +367,27 @@
       "note": "not-found Oct 22, 2026: summit page 404, no summit on edtechweek.com"
     },
     "65": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-12-24",
       "note": "verified pipeline: no change"
     },
     "66": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "67": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "68": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "69": {
@@ -402,27 +403,27 @@
       "note": "uni-augsburg.de has no mention of a 6th DACH-Tag"
     },
     "71": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "no change"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "72": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "73": {
-      "lastChecked": "2026-10-31",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-30",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "74": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-12-08",
       "note": "403 from https://www.ifla.org/"
     },
     "75": {
@@ -438,15 +439,15 @@
       "note": "no dates published for next edition"
     },
     "77": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "78": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "79": {
@@ -456,15 +457,15 @@
       "note": "no 2026 edition found; only 2025 known"
     },
     "80": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "81": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "82": {
@@ -474,57 +475,57 @@
       "note": "bibliotheksverband.de KI-Fachtag page returns no content; no 2027 KI-Fachtag announced"
     },
     "83": {
-      "lastChecked": "2026-10-31",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-30",
-      "note": "dates: \"March 21 – 24, 2027 // Austin, Texas + Online\" | proposals_due: \"Call for Proposals Open: Aug 26 – Nov 1, 2026\""
+      "recheckAfter": "2026-12-24",
+      "note": "verified pipeline: no change"
     },
     "84": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-12-08",
       "note": "403 from https://www.ifla.org/"
     },
     "85": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-12-08",
       "note": "403 from https://www.ifla.org/"
     },
     "86": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "87": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "88": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "89": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "90": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "91": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-12-24",
       "note": "verified pipeline: no change"
     },
     "92": {
@@ -534,15 +535,15 @@
       "note": "dnb.de events run through September 2026 with no 2027 AI conference listed"
     },
     "93": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-12-24",
       "note": "verified pipeline: no change"
     },
     "94": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "95": {
@@ -552,15 +553,15 @@
       "note": "2026 dates never confirmed; site blocks checks"
     },
     "96": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"May 11-14, Online\" | proposals_due: \"Monday, November 30, 2026: Deadline to submit proposals\" | proposals_due: \"Lightning Talk proposals due date is Monday, January 18, 2027.\" | posters_due: \"Poster Session proposals due date is in Monday, January 25, 2027.\" | papers_due: \"Friday, May 7, 2027: Deadline for Presentation presenters to submit a paper (up to 2500 words) for inclusion in the Co"
+      "recheckAfter": "2026-12-24",
+      "note": "dates: \"May 11-14, Online\" | proposals_due: \"The call for breakout session proposals has been posted -- due November 30, 2026.\" | proposals_due: \"Lightning Talk proposals due date is Monday, January 18, 2027.\" | posters_due: \"Monday, February 1, 2027 : Deadline to submit poster session proposals\" | papers_due: \"Friday, May 7, 2027: Deadline for Presentation presenters to submit a paper (up to 2500"
     },
     "97": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "98": {
@@ -582,15 +583,15 @@
       "note": "not-found Oct 22, 2026: slaagc.org serves an empty directory index"
     },
     "101": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "102": {
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-02-02",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "103": {
@@ -606,79 +607,81 @@
       "note": "500 from https://cultural.icpna.edu.pe/"
     },
     "105": {
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-02-02",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "106": {
-      "lastChecked": "2026-10-31",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-30",
+      "recheckAfter": "2026-12-24",
       "note": "verified pipeline: no change"
     },
     "107": {
-      "lastChecked": "2026-10-31",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-30",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "108": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "109": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "110": {
-      "lastChecked": "2026-10-31",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-30",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "111": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "not-found",
-      "recheckAfter": "2026-12-21",
+      "recheckAfter": "2027-01-23",
       "note": "ENOTFOUND from https://gla.georgialibraries.org/Conferences"
     },
     "112": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
-      "note": "txla.org has no TCAL 2027 announcement"
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "113": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"April 19-22, 2027 at the Henry B. Gonzalez Convention Center in San Antonio, Texas\" | early_bird_ends: \"Early Bird October 1, 2026 – January 31, 2027\" | regular_rate_ends: \"Standard February 1 – March 31, 2027\""
+      "recheckAfter": "2026-12-24",
+      "note": "verified pipeline: no change"
     },
     "114": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "115": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-12-08",
       "note": "403 from https://www.amigos.org/"
     },
     "116": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21"
+      "recheckAfter": "2026-12-24",
+      "note": "dates: \"Save the date for the ALA 2027 Annual Conference & Exhibition, June 24–28, in New Orleans, Louisiana.\" | early_bird_ends: \"Early: Through March 31 | Advance: April 1 – June 18 | Standard: June 19 – June 28\" | regular_rate_ends: \"Early: Through March 31 | Advance: April 1 – June 18 | Standard: June 19 – June 28\""
     },
     "117": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "118": {
@@ -688,69 +691,69 @@
       "note": "rbms.info lists the 2026 conference only"
     },
     "119": {
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-12-04",
-      "note": "dates: \"accepting proposals for the 2027 Virtual Library Publishing Forum to be held May 10-13, 2027!\" | proposals_due: \"The proposal deadline is November 6, 2026.\""
+      "recheckAfter": "2026-12-24",
+      "note": "verified pipeline: no change"
     },
     "120": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-12-08",
       "note": "ECONNRESET from https://acrlnec.org/"
     },
     "121": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-12-08",
       "note": "UNABLE_TO_VERIFY_LEAF_SIGNATURE from https://www.febab.org.br/"
     },
     "122": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "recheckAfter": "2026-12-24",
+      "note": "dates: \"EAHIL 2027 Groningen – UMCG 28 June – 2 July 2027\" | proposals_due: \"The call for abstracts will close on 31 December 2026 .\""
     },
     "123": {
-      "lastChecked": "2026-09-02",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2026-12-01",
-      "note": "caul.edu.au lists only September 2026 community-of-practice meetings; no 2027 event"
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "124": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "125": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "126": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "127": {
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-12-04",
-      "note": "dates: \"City St George’s, University of London, 21-23 April 2027\" | proposals_due: \"Call for presentations deadline: 16 November 2026 (15:00 GMT)\""
+      "recheckAfter": "2026-12-24",
+      "note": "verified pipeline: no change"
     },
     "128": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-12-24",
       "note": "verified pipeline: no change"
     },
     "129": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-12-08",
       "note": "403 from https://www.ifla.org/"
     },
     "130": {
@@ -760,9 +763,9 @@
       "note": "miala.org lists the 2026 MIX conference only"
     },
     "131": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
+      "recheckAfter": "2026-12-08",
       "note": "403 from https://www.ila.org/forum/1/illinois-association-of-college-research-libraries-forum-iacrl"
     },
     "132": {
@@ -772,9 +775,9 @@
       "note": "metro.org lists the March 2026 STEM mini conference only"
     },
     "134": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
+      "recheckAfter": "2026-12-24",
       "note": "verified pipeline: no change"
     },
     "135": {
@@ -784,9 +787,9 @@
       "note": "verified pipeline: no change"
     },
     "136": {
-      "lastChecked": "2026-10-31",
+      "lastChecked": "2026-11-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-11-14",
+      "recheckAfter": "2026-12-08",
       "note": "403 from https://alise.org/event/ALISE2026"
     },
     "137": {
@@ -796,82 +799,82 @@
       "note": "hand check: series still running, webinars Nov + Dec 2026; listing correct"
     },
     "138": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "139": {
-      "lastChecked": "2026-10-22",
-      "outcome": "blocked",
-      "recheckAfter": "2026-11-05",
-      "note": "ECONNREFUSED from https://ea-tel.eu/ectel2026"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "140": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "dates: \"Bett UK: Leading EdTech Event | 20-22 Jan 2027, ExCeL London\" | registration_closes: \"On-time registration closes Monday 7 December 2026\""
+      "recheckAfter": "2026-12-24",
+      "note": "verified pipeline: no change"
     },
     "141": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "142": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "143": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "145": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "recheckAfter": "2026-12-24",
+      "note": "dates: \"July 19-22, 2027 : ICALT 2027 Conference\" | papers_due: \"January 15, 2027 : Submission deadline for all papers (Full paper, Short paper, Discussion paper, and DC paper)\" | registration_closes: \"May 10, 2027 : Author’s registration deadline\" | early_bird_ends: \"June 4, 2027 : Non-authors’ early bird registration deadline\" | registration_closes: \"June 18, 2027: In-person non-author registrat"
     },
     "146": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "lastChecked": "2026-11-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-02-22",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "147": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "148": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "149": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "150": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-11-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2027-01-20",
+      "recheckAfter": "2027-02-22",
       "note": "verified pipeline: no next edition on saved pages"
     },
     "151": {
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-11-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-12-04",
-      "note": "dates: \"to be held from 24-28 May 2027 in Livingstone, Zambia\" | papers_due: \"Submission of presentation slides (PowerPoint) – 27 th December 2026\" | proposals_due: \"Submission of description for Ignite Talks – 9 th November, 2026\""
+      "recheckAfter": "2026-12-24",
+      "note": "dates: \"Conference Date: 24 th – 28 th May, 2027, Livingstone, Zambia\" | papers_due: \"Submission of presentation slides (PowerPoint) – 27 th December 2026\""
     },
     "152": {
       "lastChecked": "2026-09-02",
