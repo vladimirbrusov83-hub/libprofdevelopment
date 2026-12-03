@@ -4,7 +4,7 @@ PRODID:-//Professional Development for Academic Libraries//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:conf-145-2027-07-19@libprofdevelopment
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270723
 SUMMARY:IEEE International Conference on Advanced Learning Technologies (ICALT) 2027
