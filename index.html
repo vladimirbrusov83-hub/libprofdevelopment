@@ -3460,7 +3460,9 @@ render();
   var band = canvas.parentElement, ctx = canvas.getContext("2d"), W = 0, H = 0;
   var DPR = Math.min(window.devicePixelRatio || 1, 2);
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var T_ERASE = 3.6, T_DRAW = 6.5, LAG = 0.3, HOLD = 4;   // seconds
+  var T_ERASE = 5, T_DRAW = 8, LAG = 0.9, HOLD = 4;   // seconds
+  var GROW = 0.07;                                      // share of the drawing time one stroke takes to be drawn
+  function ease(t) { t = Math.max(0, Math.min(1, t)); return 0.45 * t + 0.55 * t * t * (3 - 2 * t); }
 
   /* chalk line, chalk shading, charcoal: each a colour broken up by paper grain */
   var PAT = ["#dfe9f6", "#f3f1e8", "#04101f"].map(function (color) {
@@ -3486,6 +3488,8 @@ render();
         var j = Math.sin(i * 91.7) * 0.5 + 0.5;
         return { k: s[0], w: s[1] / 10, a: s[2] / 100, p: p, t: [0, 0.2, 0.36][s[0]] + (p[0] / d.w * 0.8 + j * 0.2) * [0.5, 0.52, 0.64][s[0]] };
       }).sort(function (m, n) { return m.t - n.t; });
+      // Even out the pace, so no moment gets a sudden rush of strokes.
+      a.p.forEach(function (s, i) { s.t = (0.4 * s.t + 0.6 * i / a.p.length) * (1 - GROW); });
     }).catch(function () { a.bad = true; }));
   }
 
@@ -3503,35 +3507,60 @@ render();
     return { s: s, x: Math.min(w - a.w * s * 0.97, w * 0.72 - a.w * s / 2), y: y };
   }
 
-  function Sheet(a) { this.a = a; this.c = document.createElement("canvas"); this.c.width = W; this.c.height = H; this.x = this.c.getContext("2d"); this.i = 0; this.e = 0; this.q = place(a); }
-  Sheet.prototype.drawTo = function (t) {
-    var P = this.a.p, x = this.x, k = this.q.s * DPR, ox = this.q.x * DPR, oy = this.q.y * DPR;
-    x.lineCap = x.lineJoin = "round";
-    for (; this.i < P.length && P[this.i].t <= t; this.i++) {
-      var s = P[this.i], p = s.p;
-      x.strokeStyle = PAT[s.k]; x.globalAlpha = s.a * 0.95; x.lineWidth = Math.max(0.55 * DPR, s.w * k);
-      x.beginPath(); x.moveTo(ox + p[0] * k, oy + p[1] * k);
-      for (var n = 2; n < p.length; n += 2) x.lineTo(ox + p[n] * k, oy + p[n + 1] * k);
-      x.stroke();
+  function Sheet(a) { this.a = a; this.c = document.createElement("canvas"); this.c.width = W; this.c.height = H; this.x = this.c.getContext("2d"); this.i = 0; this.q = place(a); }
+  // One stroke, or only its first part (f < 1) while it is still being drawn.
+  Sheet.prototype.stroke = function (x, s, f) {
+    var p = s.p, k = this.q.s * DPR, ox = this.q.x * DPR, oy = this.q.y * DPR, n, left = Infinity;
+    if (f < 1) {
+      if (!s.l) for (s.l = 0.01, n = 2; n < p.length; n += 2) s.l += Math.hypot(p[n] - p[n - 2], p[n + 1] - p[n - 1]);
+      f = f * (2 - f); left = s.l * f;
     }
+    x.strokeStyle = PAT[s.k]; x.globalAlpha = s.a * 0.95 * Math.min(1, f * 1.6); x.lineWidth = Math.max(0.55 * DPR, s.w * k);
+    x.beginPath(); x.moveTo(ox + p[0] * k, oy + p[1] * k);
+    for (n = 2; n < p.length && left > 0; n += 2) {
+      var dx = p[n] - p[n - 2], dy = p[n + 1] - p[n - 1], d = left === Infinity ? 0 : Math.hypot(dx, dy), m = d > left ? left / d : 1;
+      x.lineTo(ox + (p[n - 2] + dx * m) * k, oy + (p[n - 1] + dy * m) * k); left -= d;
+    }
+    x.stroke();
   };
-  // The eraser zigzags left to right with a soft edge.
-  Sheet.prototype.eraseTo = function (t) {
-    var N = 260, q = this.q, aw = this.a.w * q.s, ah = this.a.h * q.s, r = ah * 0.13 * DPR, x = this.x;
-    function pt(u) { var z = Math.abs(((u * 13) % 2) - 1); return [(q.x + aw * (-0.06 + u * 1.12 + (z - 0.5) * 0.07)) * DPR, (q.y + ah * (-0.04 + z * 1.08)) * DPR]; }
-    x.globalCompositeOperation = "destination-out"; x.lineCap = "round"; x.strokeStyle = "#000";
-    for (; this.e < N && this.e / N <= t; this.e++) {
-      var A = pt(this.e / N), B = pt((this.e + 1) / N);
-      [[3, 0.12], [2, 0.25], [1.2, 0.5]].forEach(function (w) { x.globalAlpha = w[1]; x.lineWidth = r * w[0]; x.beginPath(); x.moveTo(A[0], A[1]); x.lineTo(B[0], B[1]); x.stroke(); });
+  // Finished strokes stay on the sheet; the ones in progress are redrawn each frame on top.
+  Sheet.prototype.drawTo = function (t) {
+    var P = this.a.p, x = this.x; this.t = t;
+    x.lineCap = x.lineJoin = "round";
+    for (; this.i < P.length && P[this.i].t + GROW <= t + 1e-6; this.i++) this.stroke(x, P[this.i], 1);
+  };
+  Sheet.prototype.show = function () {
+    var P = this.a.p, i = this.i; ctx.drawImage(this.c, 0, 0);
+    ctx.lineCap = ctx.lineJoin = "round";
+    for (; i < P.length && P[i].t < this.t; i++) this.stroke(ctx, P[i], (this.t - P[i].t) / GROW);
+    ctx.globalAlpha = 1;
+  };
+  // A wide soft eraser sways left to right, and what it leaves fades out behind it.
+  // The wiped area is kept as a small blurred mask and cut out of the finished picture.
+  Sheet.prototype.showErased = function (t) {
+    var q = this.q, aw = this.a.w * q.s, ah = this.a.h * q.s, m = this.m, N = 420, D = 6, R = Math.max(26, ah * 0.17) / D, x;
+    if (!m) { m = this.m = document.createElement("canvas"); m.width = Math.ceil(W / DPR / D); m.height = Math.ceil(H / DPR / D); this.e = 0; }
+    x = m.getContext("2d");
+    for (; this.e <= N && this.e / N <= t; this.e++) {
+      var u = this.e / N, z = Math.sin(u * Math.PI * 9 - Math.PI / 2);
+      var cx = (q.x + aw * (-0.12 + u * 1.24 + z * 0.04)) / D, cy = (q.y + ah * (0.5 + z * 0.5)) / D, g = x.createRadialGradient(cx, cy, 0, cx, cy, R);
+      g.addColorStop(0, "rgba(0,0,0,.2)"); g.addColorStop(0.5, "rgba(0,0,0,.09)"); g.addColorStop(1, "rgba(0,0,0,0)");
+      x.fillStyle = g; x.fillRect(cx - R, cy - R, 2 * R, 2 * R);
     }
-    x.globalCompositeOperation = "source-over";
+    ctx.drawImage(this.c, 0, 0);
+    ctx.globalCompositeOperation = "destination-out"; ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(m, 0, 0, W, H);
+    var edge = (q.x + aw * (-0.42 + t * 1.45)) * DPR, soft = aw * 0.36 * DPR, l = ctx.createLinearGradient(edge, 0, edge + soft, soft * 0.18);
+    l.addColorStop(0, "#000"); l.addColorStop(0.35, "rgba(0,0,0,.7)"); l.addColorStop(0.7, "rgba(0,0,0,.2)"); l.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = l; ctx.fillRect(0, 0, W, H);
+    ctx.globalCompositeOperation = "source-over";
   };
 
   var cur = null, old = null, n = 0, clock = 0, prev = 0, raf = 0, visible = true, paused = false;
-  function paint(ghost) {
+  function paint(erased) {
     ctx.clearRect(0, 0, W, H);
-    if (old && ghost > 0) { ctx.globalAlpha = ghost; ctx.drawImage(old.c, 0, 0); ctx.globalAlpha = 1; }
-    ctx.drawImage(cur.c, 0, 0);
+    if (old && erased < 1) old.showErased(erased);
+    cur.show();
   }
   function caption(a) {
     cap.style.opacity = 0;
@@ -3546,20 +3575,19 @@ render();
   function upNext() { return ART[n % ART.length]; }
   function advance() {
     old = cur; cur = new Sheet(upNext()); n++; clock = 0; caption(cur.a);
-    if (ART.length > 1) load(upNext());
   }
   function step(dt) {
     var lag = old ? LAG : 0, end = lag + T_DRAW, before = clock;
     clock += dt;
+    if (clock > end && ART.length > 1) load(upNext());    // fetched while the picture rests, so it never disturbs the motion
     if (clock > end + HOLD) {
       while (upNext().bad && ART.length > 1) { ART.splice(ART.indexOf(upNext()), 1); n = ART.indexOf(cur.a) + 1; load(upNext()); }
       if (ART.length > 1 && upNext().p) advance();
       return;
     }
     if (before > end + 0.1) return;                       // finished picture: nothing to repaint
-    if (old) old.eraseTo(clock / T_ERASE);
-    cur.drawTo((clock - lag) / T_DRAW);
-    paint(old ? 1 - Math.max(0, clock - T_ERASE) / 1.6 : 0);
+    cur.drawTo(ease((clock - lag) / T_DRAW));
+    paint(ease(clock / T_ERASE));
   }
   function tick(now) {
     raf = 0;
@@ -3573,7 +3601,7 @@ render();
     if (w === W && h === H) return false;
     W = canvas.width = w; H = canvas.height = h; return true;
   }
-  function finish() { old = null; cur = new Sheet(cur.a); cur.drawTo(9); clock = T_DRAW + 0.2; paint(0); }
+  function finish() { old = null; cur = new Sheet(cur.a); cur.drawTo(9); clock = T_DRAW + 0.2; paint(1); }
 
   pauseBtn.addEventListener("click", function () {
     paused = !paused;
