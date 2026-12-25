@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-31-2027-03-08@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270308
-DTEND;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270312
 SUMMARY:LAK 2027 — Int'l Conference on Learning Analytics and Knowledge
 LOCATION:Recife\, Brazil
 DESCRIPTION:Society for Learning Analytics Research (SoLAR) · https://www.solaresearch.org/events/lak/lak27/general-call/

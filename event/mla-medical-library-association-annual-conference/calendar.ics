@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-35-2027-05-25@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270525
-DTEND;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270528
 SUMMARY:MLA 2027 — Medical Library Association Annual Conference
 LOCATION:Denver\, CO
 DESCRIPTION:Medical Library Association (MLA) · https://www.mlanet.org/article/join-us-for-the-mla-27-official-invitation/

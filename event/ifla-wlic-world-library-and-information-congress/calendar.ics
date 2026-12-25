@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-21-2027-08-09@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270809
-DTEND;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270813
 SUMMARY:IFLA WLIC 2027 — World Library and Information Congress
 LOCATION:London\, United Kingdom
 DESCRIPTION:International Federation of Library Associations (IFLA) · https://2027.ifla.org/

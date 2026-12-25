@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-53-2027-06-01@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270603
 SUMMARY:Teaching and Learning with AI Conference (UCF)
 LOCATION:Orlando\, FL (Walt Disney Dolphin Resort)
 DESCRIPTION:University of Central Florida (UCF) · https://aiforall.ucf.edu/teachwithai/

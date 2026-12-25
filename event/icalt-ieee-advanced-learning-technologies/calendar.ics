@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-145-2027-07-19@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270719
-DTEND;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270722
 SUMMARY:IEEE International Conference on Advanced Learning Technologies (ICALT) 2027
 LOCATION:Dortmund\, Germany
 DESCRIPTION:IEEE Technical Committee on Learning Technology · https://tc.computer.org/tclt/icalt-2027/

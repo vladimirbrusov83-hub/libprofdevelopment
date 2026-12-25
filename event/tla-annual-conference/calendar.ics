@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-113-2027-04-19@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270419
-DTEND;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270422
 SUMMARY:TLA Annual Conference 2027
 LOCATION:San Antonio\, TX (Henry B. González Convention Center)
 DESCRIPTION:Texas Library Association · https://conference.txla.org/

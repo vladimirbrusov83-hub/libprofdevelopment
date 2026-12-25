@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-36-2027-06-28@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270628
-DTEND;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270703
 SUMMARY:DH2027 — Digital Humanities 2027
 LOCATION:Galway\, Ireland (University of Galway)
 DESCRIPTION:Alliance of Digital Humanities Organizations (ADHO) · https://adho.org/2025/02/12/dh2027-is-in-galway/

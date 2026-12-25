@@ -4,9 +4,9 @@ PRODID:-//Professional Development for Academic Libraries//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:conf-75-2027-06-22@libprofdevelopment
-DTSTAMP:20261022T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270622
-DTEND;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270625
 SUMMARY:BiblioCon 2027
 LOCATION:Nuremberg\, Germany
 DESCRIPTION:Berufsverband Information Bibliothek (BIB) + VDB · https://www.bib-info.de/

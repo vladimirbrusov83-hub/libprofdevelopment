@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Professional Development for Academic Libraries//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:conf-118-2027-06-08@libprofdevelopment
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:RBMS Conference 2027
+LOCATION:Reno\, NV (+ online)
+DESCRIPTION:Rare Books & Manuscripts Section (ACRL/ALA) · https://rbms.info/conferences/
+URL:https://rbms.info/conferences/
+END:VEVENT
+END:VCALENDAR

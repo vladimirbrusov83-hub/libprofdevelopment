@@ -49,10 +49,10 @@
       "note": "superseded by #11 ACRL 2027 (announced); ACRL is biennial. 2025 rows render nowhere"
     },
     "11": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-12-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "no extension found"
+      "recheckAfter": "2027-01-23",
+      "note": "hand-verified on ALA press release Nov 3 2026"
     },
     "12": {
       "lastChecked": "2026-09-02",
@@ -85,9 +85,9 @@
       "note": "superseded by #15 (2026-11-18); 2025 rows are filtered out of the page"
     },
     "17": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "403 from https://www.cni.org/event/fall-2026-membership-meeting"
     },
     "18": {
@@ -103,10 +103,10 @@
       "note": "superseded by #107 (2026-11-02); 2025 rows are filtered out of the page"
     },
     "20": {
-      "lastChecked": "2026-09-02",
-      "outcome": "no-future-edition",
-      "recheckAfter": "2026-12-01",
-      "note": "charleston-hub.com lists the June 2026 Berlin edition and past years; no 2027 date"
+      "lastChecked": "2026-12-24",
+      "outcome": "resolved",
+      "recheckAfter": "2027-01-23",
+      "note": "dates: \"Online, March 2-3, 2027\""
     },
     "21": {
       "lastChecked": "2026-12-03",
@@ -133,9 +133,9 @@
       "note": "verified pipeline: no change"
     },
     "25": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "403 from https://events.educause.edu/annual-conference"
     },
     "26": {
@@ -145,9 +145,9 @@
       "note": "superseded by #25 (2026-09-29); 2025 rows are filtered out of the page"
     },
     "27": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "403 from https://events.educause.edu/educause-summit/2026"
     },
     "28": {
@@ -241,10 +241,10 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "43": {
-      "lastChecked": "2026-09-02",
-      "outcome": "no-future-edition",
-      "recheckAfter": "2026-12-01",
-      "note": "con.openedx.org covers the May 2026 Salt Lake City conference only"
+      "lastChecked": "2026-12-24",
+      "outcome": "resolved",
+      "recheckAfter": "2027-01-23",
+      "note": "dates: \"Join the people building the future of open learning from June 22 to 24, 2027 in Montevideo .\" | location: \"LATU Innovation Park, Montevideo, Uruguay\""
     },
     "44": {
       "lastChecked": "2026-12-03",
@@ -265,9 +265,9 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "47": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "403 from https://www.ifla.org/events/save-the-date-ifla-wlic-2026-satellite-conference-ai-in-public-libraries/"
     },
     "48": {
@@ -391,10 +391,10 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "69": {
-      "lastChecked": "2026-09-02",
+      "lastChecked": "2026-12-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2026-12-01",
-      "note": "uchile.cl lists no 2027 Congreso de Bibliotecas Universitarias y Especializadas"
+      "recheckAfter": "2027-03-24",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "70": {
       "lastChecked": "2026-12-03",
@@ -421,16 +421,16 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "74": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "403 from https://www.ifla.org/"
     },
     "75": {
-      "lastChecked": "2026-10-22",
+      "lastChecked": "2026-12-24",
       "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "verified pipeline: no change"
+      "recheckAfter": "2027-01-23",
+      "note": "hand-verified: German page, checker only knows English words"
     },
     "76": {
       "lastChecked": "2026-10-22",
@@ -481,15 +481,15 @@
       "note": "verified pipeline: no change"
     },
     "84": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "403 from https://www.ifla.org/"
     },
     "85": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "403 from https://www.ifla.org/"
     },
     "86": {
@@ -529,10 +529,10 @@
       "note": "verified pipeline: no change"
     },
     "92": {
-      "lastChecked": "2026-09-02",
+      "lastChecked": "2026-12-24",
       "outcome": "no-future-edition",
-      "recheckAfter": "2026-12-01",
-      "note": "dnb.de events run through September 2026 with no 2027 AI conference listed"
+      "recheckAfter": "2027-03-24",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "93": {
       "lastChecked": "2026-12-03",
@@ -667,9 +667,9 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "115": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "403 from https://www.amigos.org/"
     },
     "116": {
@@ -685,10 +685,10 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "118": {
-      "lastChecked": "2026-09-02",
-      "outcome": "no-future-edition",
-      "recheckAfter": "2026-12-01",
-      "note": "rbms.info lists the 2026 conference only"
+      "lastChecked": "2026-12-24",
+      "outcome": "resolved",
+      "recheckAfter": "2027-01-23",
+      "note": "hand-verified on rbms.info and the RBMS proposal form"
     },
     "119": {
       "lastChecked": "2026-12-03",
@@ -697,16 +697,16 @@
       "note": "verified pipeline: no change"
     },
     "120": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "ECONNRESET from https://acrlnec.org/"
     },
     "121": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
-      "note": "UNABLE_TO_VERIFY_LEAF_SIGNATURE from https://www.febab.org.br/"
+      "recheckAfter": "2027-01-07",
+      "note": "ERR_TLS_CERT_ALTNAME_INVALID from https://www.febab.org.br/"
     },
     "122": {
       "lastChecked": "2026-12-03",
@@ -751,9 +751,9 @@
       "note": "verified pipeline: no change"
     },
     "129": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "403 from https://www.ifla.org/"
     },
     "130": {
@@ -763,9 +763,9 @@
       "note": "verified pipeline: no next edition on saved pages"
     },
     "131": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "403 from https://www.ila.org/forum/1/illinois-association-of-college-research-libraries-forum-iacrl"
     },
     "132": {
@@ -787,16 +787,16 @@
       "note": "verified pipeline: no change"
     },
     "136": {
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-24",
       "outcome": "blocked",
-      "recheckAfter": "2026-12-17",
+      "recheckAfter": "2027-01-07",
       "note": "403 from https://alise.org/event/ALISE2026"
     },
     "137": {
-      "lastChecked": "2026-10-22",
-      "outcome": "resolved",
-      "recheckAfter": "2026-11-21",
-      "note": "hand check: series still running, webinars Nov + Dec 2026; listing correct"
+      "lastChecked": "2026-12-24",
+      "outcome": "no-future-edition",
+      "recheckAfter": "2027-03-24",
+      "note": "verified pipeline: no next edition on saved pages"
     },
     "138": {
       "lastChecked": "2026-12-03",

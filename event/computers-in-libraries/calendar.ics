@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-65-2027-03-16@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270318
 SUMMARY:Computers in Libraries 2027
 LOCATION:Arlington\, VA
 DESCRIPTION:Information Today\, Inc. · https://computersinlibraries.infotoday.com/

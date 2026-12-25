@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-1-2027-06-07@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270607
-DTEND;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270610
 SUMMARY:GAIL 2027 — Generative AI in Libraries Virtual Conference
 LOCATION:Virtual (Zoom Events)
 DESCRIPTION:Sam Houston State University Libraries & Virginia Tech TELOS · https://shsulibraryguides.org/genailibraries

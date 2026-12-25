@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-45-2027-06-01@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270604
 SUMMARY:AIR Forum 2027
 LOCATION:Denver\, CO (Colorado Convention Center)
 DESCRIPTION:Association for Institutional Research (AIR) · https://www.airweb.org/forum/2027/home

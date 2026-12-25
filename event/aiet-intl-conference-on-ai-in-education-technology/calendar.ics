@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-30-2027-07-28@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270728
-DTEND;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270730
 SUMMARY:AIET 2027 — 7th Int'l Conference on AI in Education Technology
 LOCATION:Cologne\, Germany
 DESCRIPTION:Academic Network / University of Zagreb · https://www.aiet.org/

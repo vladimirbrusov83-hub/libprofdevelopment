@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Professional Development for Academic Libraries//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:conf-20-2027-03-02@libprofdevelopment
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Charleston In Between 2027
+LOCATION:Online
+DESCRIPTION:Charleston Hub · https://www.charleston-hub.com/the-charleston-conference/welcome/charleston-in-between/
+URL:https://www.charleston-hub.com/the-charleston-conference/welcome/charleston-in-between/
+END:VEVENT
+END:VCALENDAR

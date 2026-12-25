@@ -20,7 +20,10 @@ const node = (script, args) => execFileSync(process.execPath, [path.join(__dirna
 console.log("── 1/4 download pages");
 node("conf-fetch.js", sel);
 const manifest = JSON.parse(fs.readFileSync(path.join(PAGES, "manifest.json"), "utf8"));
-const ids = sel[0] === "--ids" ? sel[1].split(",") : Object.keys(manifest);
+// --queue = only what was queued (and so downloaded) this run. The manifest also remembers every
+// earlier run; using all of it would stamp conferences as "checked today" from old saved pages.
+const ids = sel[0] === "--ids" ? sel[1].split(",")
+  : [...new Set(require("./conf-queue.json").flatMap(q => q.entries.map(e => String(e.id ?? e))))];
 const okIds = ids.filter(id => manifest[id] && manifest[id].verdict === "ok");
 
 console.log("\n── 2/4 extract with Haiku");

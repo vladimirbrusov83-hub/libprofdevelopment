@@ -6,7 +6,7 @@ BEGIN:VEVENT
 UID:conf-83-2027-03-21@libprofdevelopment
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270324
 SUMMARY:ER&L Fest 2027 — Electronic Resources & Libraries
 LOCATION:Austin\, TX (AT&T Hotel & Conference Center) + Online
 DESCRIPTION:Electronic Resources & Libraries · https://electroniclibrarian.org/conference-info/
