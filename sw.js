@@ -18,8 +18,8 @@ self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  // Same-site files, Google Fonts and the globe's coastline data; nothing else.
-  const cacheable = url.origin === location.origin || /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname) || url.hostname === "cdn.jsdelivr.net";
+  // Same-site files and Google Fonts; nothing else.
+  const cacheable = url.origin === location.origin || /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname);
   if (!cacheable) return;
   e.respondWith(
     fetch(req).then(res => {
