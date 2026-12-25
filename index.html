@@ -3416,34 +3416,34 @@ render();
   if (!canvas || !canvas.getContext || !window.fetch) return;
 
   // Keyed by the text before the first comma/bracket of a conference's location:
-  // [file, caption, optional height as a share of the band].
+  // [file, caption, height as a share of the band (0 = automatic), which way the camera drifts].
   var SKETCHES = {
-    "London": ["london", "Tower Bridge, London"],
-    "Barnard College": ["newyork", "Brooklyn Bridge, New York"],
-    "New York": ["newyork", "Brooklyn Bridge, New York"],
-    "Livingstone": ["livingstone", "Victoria Falls, Livingstone"],
-    "Cologne": ["cologne", "Cologne Cathedral, Cologne"],
-    "Austin": ["austin", "Texas State Capitol, Austin"],
-    "Denver": ["denver", "Union Station, Denver", 0.88],
-    "Boston": ["boston", "Old State House, Boston"],
-    "San Diego": ["sandiego", "California Tower, San Diego"],
-    "San Antonio": ["sanantonio", "The Alamo, San Antonio"],
-    "Orlando": ["orlando", "Lake Eola, Orlando", 1.06],
-    "Dortmund": ["dortmund", "St. Reinold's Church, Dortmund"],
-    "Montevideo": ["montevideo", "Palacio Salvo, Montevideo", 1.04],
-    "Recife": ["recife", "Marco Zero, Recife"],
-    "Portland": ["portland", "St. Johns Bridge, Portland"],
-    "Glasgow": ["glasgow", "University of Glasgow"],
-    "Arlington": ["arlington", "Arlington Memorial Bridge, Arlington", 1.02],
-    "San Juan": ["sanjuan", "El Morro, San Juan"],
-    "Nuremberg": ["nuremberg", "Imperial Castle, Nuremberg"],
-    "New Orleans": ["neworleans", "St. Louis Cathedral, New Orleans"],
-    "Salvador": ["salvador", "Lacerda Elevator, Salvador"],
-    "Reno": ["reno", "The Reno Arch", 1.12],
-    "Groningen": ["groningen", "Martini Tower, Groningen", 1.02],
-    "Galway": ["galway", "The Long Walk, Galway", 0.98],
-    "Chandler": ["chandler", "San Marcos Hotel, Chandler", 1.0],
-    "Altoona": ["altoona", "Iowa State Capitol, Des Moines", 1.0]
+    "London": ["london", "Tower Bridge, London", 0, "right"],
+    "Barnard College": ["newyork", "Brooklyn Bridge, New York", 0, "right"],
+    "New York": ["newyork", "Brooklyn Bridge, New York", 0, "right"],
+    "Livingstone": ["livingstone", "Victoria Falls, Livingstone", 0, "up"],
+    "Cologne": ["cologne", "Cologne Cathedral, Cologne", 0, "up"],
+    "Austin": ["austin", "Texas State Capitol, Austin", 0, "right"],
+    "Denver": ["denver", "Union Station, Denver", 0.88, "up"],
+    "Boston": ["boston", "Old State House, Boston", 0, "right"],
+    "San Diego": ["sandiego", "California Tower, San Diego", 0, "up"],
+    "San Antonio": ["sanantonio", "The Alamo, San Antonio", 0, "up"],
+    "Orlando": ["orlando", "Lake Eola, Orlando", 1.06, "up"],
+    "Dortmund": ["dortmund", "St. Reinold's Church, Dortmund", 0, "left"],
+    "Montevideo": ["montevideo", "Palacio Salvo, Montevideo", 1.04, "up"],
+    "Recife": ["recife", "Marco Zero, Recife", 0, "left"],
+    "Portland": ["portland", "St. Johns Bridge, Portland", 0, "left"],
+    "Glasgow": ["glasgow", "University of Glasgow", 0, "left"],
+    "Arlington": ["arlington", "Arlington Memorial Bridge, Arlington", 1.02, "left"],
+    "San Juan": ["sanjuan", "El Morro, San Juan", 0, "right"],
+    "Nuremberg": ["nuremberg", "Imperial Castle, Nuremberg", 0, "left"],
+    "New Orleans": ["neworleans", "St. Louis Cathedral, New Orleans", 0, "right"],
+    "Salvador": ["salvador", "Lacerda Elevator, Salvador", 0, "right"],
+    "Reno": ["reno", "The Reno Arch", 1.12, "right"],
+    "Groningen": ["groningen", "Martini Tower, Groningen", 1.02, "up"],
+    "Galway": ["galway", "The Long Walk, Galway", 0.98, "left"],
+    "Chandler": ["chandler", "San Marcos Hotel, Chandler", 1.0, "left"],
+    "Altoona": ["altoona", "Iowa State Capitol, Des Moines", 1.0, "up"]
   };
   function cityOf(c) { return c.location.split(/[,(+]/)[0].trim(); }
   var seen = {}, ART = [];
@@ -3453,7 +3453,7 @@ render();
     .forEach(function (c) {
       var m = SKETCHES[cityOf(c)];
       if (seen[m[0]]) return;
-      seen[m[0]] = 1; ART.push({ file: m[0], title: m[1], fit: m[2], conf: c });
+      seen[m[0]] = 1; ART.push({ file: m[0], title: m[1], fit: m[2], move: m[3], conf: c });
     });
   if (!ART.length) return;
 
@@ -3462,6 +3462,11 @@ render();
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var T_ERASE = 5, T_DRAW = 8, LAG = 0.9, HOLD = 4;   // seconds
   var GROW = 0.07;                                      // share of the drawing time one stroke takes to be drawn
+  // The camera drifts very slowly the whole time a picture is up: near strokes slide more than far ones.
+  // Everything lines up exactly at T_LEVEL, in the middle of the rest.
+  var LAYERS = 6, T_LEVEL = T_DRAW + HOLD / 2, T_LIFE = T_DRAW + HOLD + T_ERASE;
+  var DRIFT = 2;                                        // camera speed: 1 = barely moving
+  var MOVE = { right: [-1, 0], left: [1, 0], up: [0, 0.75] };   // where near things go as the camera moves
   function ease(t) { t = Math.max(0, Math.min(1, t)); return 0.45 * t + 0.55 * t * t * (3 - 2 * t); }
 
   /* chalk line, chalk shading, charcoal: each a colour broken up by paper grain */
@@ -3478,6 +3483,7 @@ render();
   });
 
   /* Stroke file: {w, h, s: [[kind, width*10, alpha*100, x, y, dx, dy, …], …]}.
+     z gives each stroke's nearness, 0 far to 5 near.
      Outlines come first, then shadows, then light, each moving left to right. */
   function load(a) {
     return a.wait || (a.wait = fetch("/sketch/" + a.file + ".json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
@@ -3486,10 +3492,16 @@ render();
         var x = 0, y = 0, p = [];
         for (var k = 3; k < s.length; k += 2) { x += s[k]; y += s[k + 1]; p.push(x, y); }
         var j = Math.sin(i * 91.7) * 0.5 + 0.5;
-        return { k: s[0], w: s[1] / 10, a: s[2] / 100, p: p, t: [0, 0.2, 0.36][s[0]] + (p[0] / d.w * 0.8 + j * 0.2) * [0.5, 0.52, 0.64][s[0]] };
+        return { z: d.z ? +d.z[i] : 2, k: s[0], w: s[1] / 10, a: s[2] / 100, p: p, t: [0, 0.2, 0.36][s[0]] + (p[0] / d.w * 0.8 + j * 0.2) * [0.5, 0.52, 0.64][s[0]] };
       }).sort(function (m, n) { return m.t - n.t; });
       // Even out the pace, so no moment gets a sudden rush of strokes.
       a.p.forEach(function (s, i) { s.t = (0.4 * s.t + 0.6 * i / a.p.length) * (1 - GROW); });
+      // The part of the picture each depth layer covers, so its canvas is no bigger than needed.
+      a.box = [];
+      a.p.forEach(function (s) {
+        var b = a.box[s.z] || (a.box[s.z] = [1e9, 1e9, 0, 0]);
+        for (var i = 0; i < s.p.length; i += 2) { b[0] = Math.min(b[0], s.p[i] - 3); b[1] = Math.min(b[1], s.p[i + 1] - 3); b[2] = Math.max(b[2], s.p[i] + 3); b[3] = Math.max(b[3], s.p[i + 1] + 3); }
+      });
     }).catch(function () { a.bad = true; }));
   }
 
@@ -3507,33 +3519,54 @@ render();
     return { s: s, x: Math.min(w - a.w * s * 0.97, w * 0.72 - a.w * s / 2), y: y };
   }
 
-  function Sheet(a) { this.a = a; this.c = document.createElement("canvas"); this.c.width = W; this.c.height = H; this.x = this.c.getContext("2d"); this.i = 0; this.q = place(a); }
+  function Sheet(a) {
+    var q = this.q = place(a), k = q.s * DPR;
+    this.a = a; this.i = 0; this.age = 0; this.reach = Math.max(600, a.w * q.s) * DPR;
+    this.layers = a.box.map(function (b) {
+      var c = document.createElement("canvas"), x = c.getContext("2d");
+      c.width = Math.ceil((b[2] - b[0]) * k); c.height = Math.ceil((b[3] - b[1]) * k);
+      x.lineCap = x.lineJoin = "round"; x.translate(-b[0] * k, -b[1] * k);
+      return { c: c, x: x, dx: b[0] * k, dy: b[1] * k };
+    });
+  }
+  // Where depth layer z sits right now.
+  Sheet.prototype.at = function (z) {
+    var m = MOVE[this.a.move] || MOVE.right, c = Math.min(0.6, (this.age - T_LEVEL) / T_LIFE);
+    var d = this.reach * DRIFT * c * ((z / (LAYERS - 1) - 0.4) * 0.055 + 0.012);
+    return [this.q.x * DPR + m[0] * d, this.q.y * DPR + m[1] * d];
+  };
+  Sheet.prototype.showLayers = function () {
+    this.layers.forEach(function (l, z) { var o = this.at(z); ctx.drawImage(l.c, o[0] + l.dx, o[1] + l.dy); }, this);
+  };
   // One stroke, or only its first part (f < 1) while it is still being drawn.
   Sheet.prototype.stroke = function (x, s, f) {
-    var p = s.p, k = this.q.s * DPR, ox = this.q.x * DPR, oy = this.q.y * DPR, n, left = Infinity;
+    var p = s.p, k = this.q.s * DPR, n, left = Infinity;
     if (f < 1) {
       if (!s.l) for (s.l = 0.01, n = 2; n < p.length; n += 2) s.l += Math.hypot(p[n] - p[n - 2], p[n + 1] - p[n - 1]);
       f = f * (2 - f); left = s.l * f;
     }
     x.strokeStyle = PAT[s.k]; x.globalAlpha = s.a * 0.95 * Math.min(1, f * 1.6); x.lineWidth = Math.max(0.55 * DPR, s.w * k);
-    x.beginPath(); x.moveTo(ox + p[0] * k, oy + p[1] * k);
+    x.beginPath(); x.moveTo(p[0] * k, p[1] * k);
     for (n = 2; n < p.length && left > 0; n += 2) {
       var dx = p[n] - p[n - 2], dy = p[n + 1] - p[n - 1], d = left === Infinity ? 0 : Math.hypot(dx, dy), m = d > left ? left / d : 1;
-      x.lineTo(ox + (p[n - 2] + dx * m) * k, oy + (p[n - 1] + dy * m) * k); left -= d;
+      x.lineTo((p[n - 2] + dx * m) * k, (p[n - 1] + dy * m) * k); left -= d;
     }
     x.stroke();
   };
-  // Finished strokes stay on the sheet; the ones in progress are redrawn each frame on top.
+  // Finished strokes stay on their layer; the ones in progress are redrawn each frame on top.
   Sheet.prototype.drawTo = function (t) {
-    var P = this.a.p, x = this.x; this.t = t;
-    x.lineCap = x.lineJoin = "round";
-    for (; this.i < P.length && P[this.i].t + GROW <= t + 1e-6; this.i++) this.stroke(x, P[this.i], 1);
+    var P = this.a.p; this.t = t;
+    for (; this.i < P.length && P[this.i].t + GROW <= t + 1e-6; this.i++) this.stroke(this.layers[P[this.i].z].x, P[this.i], 1);
   };
   Sheet.prototype.show = function () {
-    var P = this.a.p, i = this.i; ctx.drawImage(this.c, 0, 0);
+    var P = this.a.p, at = this.layers.map(function (l, z) { return this.at(z); }, this);
+    this.showLayers();
     ctx.lineCap = ctx.lineJoin = "round";
-    for (; i < P.length && P[i].t < this.t; i++) this.stroke(ctx, P[i], (this.t - P[i].t) / GROW);
-    ctx.globalAlpha = 1;
+    for (var i = this.i; i < P.length && P[i].t < this.t; i++) {
+      var o = at[P[i].z]; ctx.setTransform(1, 0, 0, 1, o[0], o[1]);
+      this.stroke(ctx, P[i], (this.t - P[i].t) / GROW);
+    }
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
   };
   // A wide soft eraser sways left to right, and what it leaves fades out behind it.
   // The wiped area is kept as a small blurred mask and cut out of the finished picture.
@@ -3547,7 +3580,7 @@ render();
       g.addColorStop(0, "rgba(0,0,0,.2)"); g.addColorStop(0.5, "rgba(0,0,0,.09)"); g.addColorStop(1, "rgba(0,0,0,0)");
       x.fillStyle = g; x.fillRect(cx - R, cy - R, 2 * R, 2 * R);
     }
-    ctx.drawImage(this.c, 0, 0);
+    this.showLayers();
     ctx.globalCompositeOperation = "destination-out"; ctx.imageSmoothingQuality = "high";
     ctx.drawImage(m, 0, 0, W, H);
     var edge = (q.x + aw * (-0.42 + t * 1.45)) * DPR, soft = aw * 0.36 * DPR, l = ctx.createLinearGradient(edge, 0, edge + soft, soft * 0.18);
@@ -3556,7 +3589,7 @@ render();
     ctx.globalCompositeOperation = "source-over";
   };
 
-  var cur = null, old = null, n = 0, clock = 0, prev = 0, raf = 0, visible = true, paused = false;
+  var cur = null, old = null, first = true, n = 0, clock = 0, prev = 0, raf = 0, visible = true, paused = false;
   function paint(erased) {
     ctx.clearRect(0, 0, W, H);
     if (old && erased < 1) old.showErased(erased);
@@ -3574,18 +3607,18 @@ render();
   }
   function upNext() { return ART[n % ART.length]; }
   function advance() {
-    old = cur; cur = new Sheet(upNext()); n++; clock = 0; caption(cur.a);
+    old = cur; first = !old; cur = new Sheet(upNext()); n++; clock = 0; caption(cur.a);
   }
   function step(dt) {
-    var lag = old ? LAG : 0, end = lag + T_DRAW, before = clock;
+    var lag = first ? 0 : LAG, end = lag + T_DRAW;
     clock += dt;
     if (clock > end && ART.length > 1) load(upNext());    // fetched while the picture rests, so it never disturbs the motion
     if (clock > end + HOLD) {
       while (upNext().bad && ART.length > 1) { ART.splice(ART.indexOf(upNext()), 1); n = ART.indexOf(cur.a) + 1; load(upNext()); }
-      if (ART.length > 1 && upNext().p) advance();
-      return;
+      if (ART.length > 1 && upNext().p) { advance(); return; }
     }
-    if (before > end + 0.1) return;                       // finished picture: nothing to repaint
+    cur.age += dt;
+    if (old) { old.age += dt; if (clock >= T_ERASE) old = null; }
     cur.drawTo(ease((clock - lag) / T_DRAW));
     paint(ease(clock / T_ERASE));
   }
@@ -3601,7 +3634,7 @@ render();
     if (w === W && h === H) return false;
     W = canvas.width = w; H = canvas.height = h; return true;
   }
-  function finish() { old = null; cur = new Sheet(cur.a); cur.drawTo(9); clock = T_DRAW + 0.2; paint(1); }
+  function finish() { old = null; cur = new Sheet(cur.a); cur.drawTo(9); clock = T_DRAW + LAG + 0.1; cur.age = T_LEVEL; paint(1); }
 
   pauseBtn.addEventListener("click", function () {
     paused = !paused;
@@ -3612,10 +3645,10 @@ render();
   document.addEventListener("visibilitychange", kick);
   window.addEventListener("resize", function () { if (cur && size()) finish(); });
 
-  (function first() {
+  (function start() {
     var a = upNext();
     load(a).then(function () {
-      if (a.bad) { ART.shift(); if (ART.length) first(); return; }
+      if (a.bad) { ART.shift(); if (ART.length) start(); return; }
       size(); advance();
       if (reduced) { pauseBtn.hidden = true; finish(); } else kick();
     });
